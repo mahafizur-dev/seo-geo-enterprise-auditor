@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preload" href="/fonts/pjs-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <title>Presswayy</title>
+    <script>
+      // Apply the saved theme before first paint so dark mode survives a reload
+      // on every page (not just the one holding the toggle) and there is no
+      // white flash. Explicit opt-in only — see src/hooks/useDarkMode.ts.
+      try {
+        if (localStorage.getItem('presswayy.theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+    <!-- Meta Pixel (dataset 1292785179617454) — CAPI browser side + dedup partner -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1292785179617454');
+      fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1292785179617454&ev=PageView&noscript=1"/></noscript>
+    <!-- End Meta Pixel -->
+    <!-- SEO1210: tells Google what Presswayy is (Organization + SoftwareApplication). FAQ schema lives on /faq/ where the questions are visible. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://app.presswayy.com/#organization",
+          "name": "Presswayy",
+          "url": "https://app.presswayy.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://app.presswayy.com/favicon.png",
+            "width": 192,
+            "height": 192
+          },
+          "description": "Presswayy is a 24/7 AI customer support, sales assistant, and e-commerce order automation platform for businesses in Bangladesh, supporting Bangla, English, and Banglish across Facebook Messenger, WhatsApp, Instagram, and Web.",
+          "email": "hello@presswayy.com",
+          "areaServed": { "@type": "Country", "name": "Bangladesh" }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://app.presswayy.com/#website",
+          "name": "Presswayy",
+          "url": "https://app.presswayy.com/",
+          "publisher": { "@id": "https://app.presswayy.com/#organization" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://app.presswayy.com/#software",
+          "name": "Presswayy AI Chatbot & Business Automation",
+          "url": "https://app.presswayy.com/",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "Web, Facebook Messenger, WhatsApp, Instagram",
+          "publisher": { "@id": "https://app.presswayy.com/#organization" },
+          "description": "24/7 AI assistant that answers customer questions in Bangla and English, understands product photos, collects Cash on Delivery (COD) orders, and integrates with Steadfast, Pathao, WooCommerce, and Shopify.",
+          "offers": [
+            { "@type": "Offer", "name": "Free Plan", "price": "0", "priceCurrency": "BDT", "description": "One page, up to 3 active products, no subscription fee." },
+            { "@type": "Offer", "name": "Standard Plan", "price": "3000", "priceCurrency": "BDT", "description": "Per month, plus about 1 BDT per customer for AI usage." }
+          ]
+        }
+      ]
+    }
+    </script>
+    <script type="module" crossorigin src="/assets/index-WMikVjGD.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-CNC7AqOf.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-Augu_vA3.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-BsqDz927.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-UF_OEPVj.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
